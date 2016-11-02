@@ -11,3 +11,7 @@ The use sequence would be:
 7- Same. The smiley becomes a sad face.
 
 Objective: We want to make people think over it and try to guess why all those lively pictures were turning down when he passed by. The aim is to represent some rejection to human actions.
+
+Interaction.
+
+The picture follows the presence of people to mean that viewers must not avoid the issue. Also, when viwer go closer, they should touch the picture to change the sad mean into a good one again to mean that humans have also the power to change it and make the world better.
