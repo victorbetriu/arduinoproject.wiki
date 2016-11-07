@@ -8,7 +8,7 @@ That is the reason why through an interactive image we want people to reflect.
 
 Do you want to know more about it?
 
-You can see what will do our project through a basic and simple [diagramflow](https://github.com/victorbetriu/arduinoproject/blob/master/ARDUINO_Project.jpg)
+You can see what will do our project through a basic and simple [diagramflow](https://github.com/victorbetriu/arduinoproject/blob/master/ARDUINO_Diagramflow.jpg)
 
 There is also a [storytelling](https://github.com/victorbetriu/arduinoproject/blob/master/ARDUINO_Storytelling.jpg) so that you can see how the product and the viewers
 interact 
