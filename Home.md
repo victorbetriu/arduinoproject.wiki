@@ -1,6 +1,4 @@
-#ARDUINO PROJECT
-
-Welcome! We are Helena, Victor and Anna. We will use this wiki to show you the project we're working on.
+Welcome! We are Helena, Victor and Anna. We will use this wiki to show you the project we're working on programming with Arduino.
 
 ##PROJECT DESCRIPTION
 
