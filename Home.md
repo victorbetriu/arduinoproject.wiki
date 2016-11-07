@@ -1,1 +1,8 @@
-Welcome to the arduinoproject wiki!
+#ARDUINO PROJECT
+
+Welcome! We are Helena, Victor and Anna. We will use this wiki to show you the project we're working on.
+The principal idea we want to transmit is a metaphor about climate change.
+Nowadays, it's a current issue we hear at the news. We all know it has harmful effects for our planets, but we keep going without caring too much to react and change our habits.
+That is the reason why through an interactive image we want people to reflect.
+
+Do you want to know more about it?
