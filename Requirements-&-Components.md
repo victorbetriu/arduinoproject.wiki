@@ -1,16 +1,17 @@
 ##REQUIREMENTS
 
-- In order to obtain an opaque picture in the methacrylate sheet so that the LED's light can pass though we will need a laser drawing.
-- The picture has to be detected to interact.
-- The methacrylate sheets need to turn 180º in order to follow the viewer detected
-- More than one person is needed in order to "save" the planet and light the "good" image.
+- Two pictures in two methacrylate sheets. 
+- The picture has to be detect a person to interact with him/her.
+- The methacrylate sheets need to turn in order to follow the viewer detected
+- To improve the situation (turn a "bad" picture into a "good" one) more than one person is needed. It will symbolize it is possible to "save" the planet and the light  of the "good" image will be more intense.
+
 
 ##COMPONENTS 
 
 To implement our product we need:
 
-+ 2 transparent methacrylate sheets(size to define)
++ 2 transparent methacrylate sheets(size to define). Pictures engraved with a laser machine
 + Ultrasound sensor/Camera to detect a presence
-+ Servomotor: to turn the methacrylate
-+ LED's strip 
++ Stepper Motot: to spin the methacrylate sheets and control their position
++ 2 LED's strip. White light
 + 3/4 presence sensors to be touched
