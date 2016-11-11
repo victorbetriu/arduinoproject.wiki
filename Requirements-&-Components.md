@@ -10,7 +10,7 @@
 
 To implement our product we need:
 
-+ 2 transparent methacrylate sheets(size to define). Pictures engraved with a laser machine
++ 2 transparent methacrylate sheets (size: A4). Pictures engraved with a laser machine
 + Ultrasound sensor/Camera to detect a presence
 + Stepper Motot: to spin the methacrylate sheets and control their position
 + 2 LED's strip. White light
