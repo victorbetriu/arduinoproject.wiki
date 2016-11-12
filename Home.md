@@ -3,8 +3,8 @@ Welcome! We are Helena, Victor and Anna. We will use this wiki to show you the p
 ##PROJECT DESCRIPTION
 
 The principal idea we want to transmit is a metaphor about climate change.
-Nowadays, it's a current issue we hear at the news. We all know it has harmful effects for our planets, but we keep going without caring too much to react and change our habits.
-That is the reason why through an interactive image we want people to reflect.
+Nowadays, it's a current issue we hear currently at the news. We all know it has harmful effects for our planets, but we keep going without caring too much to react and change our habits.
+That is the reason why we want people to reflect about it through an interactive image.
 
 Do you want to know more about it?
 
