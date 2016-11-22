@@ -8,6 +8,12 @@ That is the reason why we want people to reflect about it through an interactive
 
 Do you want to know more about it?
 
+Flowdiagram
+Requirements
+Material
+Components connections
+Pseudo Code
+
 You can see what will do our project through a basic and simple [flowdiagram](https://github.com/victorbetriu/arduinoproject/blob/master/ARDUINO_Diagramflow.jpg)
 
 There is also a [storytelling](https://github.com/victorbetriu/arduinoproject/blob/master/ARDUINO_Storytelling.jpg) so that you can see how the product and the viewers
