@@ -17,4 +17,4 @@ To implement our product we need:
 + 2 **LED's strip**. White light
 + 3/4 presence sensors to be touched
 
-To know exactly the components we used in our prototype clik here
+To know exactly the components we used in our prototype clik [here](https://github.com/victorbetriu/arduinoproject/wiki/Connections)
