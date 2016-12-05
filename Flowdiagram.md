@@ -1,7 +1,11 @@
 ###FLOWDIAGRAM
 
+The flowdiagram will enable us to understand the different opptions our product can do
+
 ![](https://github.com/victorbetriu/arduinoproject/blob/master/ARDUINO_Diagramflow.jpg)
 
 ###STORYTELLING
+
+We present an storytelling to show how the product and the viewers interact.
 
 ![](https://github.com/victorbetriu/arduinoproject/blob/Storytelling/STORYTELLING_ARDUINO-01.jpg)
