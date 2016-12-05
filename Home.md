@@ -17,6 +17,7 @@ That is the reason why we want to present you...
 
 Do you want to know more about it?
 
+- [Idea Proposal] (https://github.com/victorbetriu/arduinoproject/wiki/2.-Idea-Proposal)
 - [Interaction] (https://github.com/victorbetriu/arduinoproject/wiki/Interaction)
 - [Requirements & Components] (https://github.com/victorbetriu/arduinoproject/wiki/Requirements-&-Components)
 - [Material list] (https://github.com/victorbetriu/arduinoproject/wiki/Material-list)
