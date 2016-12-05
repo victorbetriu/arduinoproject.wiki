@@ -1,3 +1,7 @@
+###INTERACTION
+
+![](https://github.com/victorbetriu/arduinoproject/blob/1183f495dc023479d2bf3e612b336963b83fc9a1/meaning.jpg)
+
 ###FLOWDIAGRAM
 
 The flowdiagram will enable us to understand the different opptions our product can do
