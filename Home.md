@@ -12,11 +12,11 @@ That is the reason why we want to present you...
 
 Do you want to know more about it?
 
-- Flowdiagram
-- Requirements
-- Material
-- Components connections
-- Pseudo Code
+- [Interaction] (https://github.com/victorbetriu/arduinoproject/wiki/Interaction)
+- [Requirements & Components] (https://github.com/victorbetriu/arduinoproject/wiki/Requirements-&-Components)
+- [Material list] (https://github.com/victorbetriu/arduinoproject/wiki/Material-list)
+- [Components connections] (https://github.com/victorbetriu/arduinoproject/wiki/Connections)
+- [Pseudo Code] (https://github.com/victorbetriu/arduinoproject/wiki/Code)
 
 You can see what will do our project through a basic and simple [flowdiagram](https://github.com/victorbetriu/arduinoproject/blob/master/ARDUINO_Diagramflow.jpg)
 
