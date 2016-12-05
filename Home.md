@@ -7,6 +7,9 @@ Nowadays, it's a current issue we hear currently at the news. We all know it has
 That is the reason why we want people to reflect about it through an interactive image. 
 "We can't ignore humans have altered natural rythm of our planet but at the same time the change is in our hands"
 
+That is the reason why we want to presento you...
+![](https://github.com/victorbetriu/arduinoproject/blob/1183f495dc023479d2bf3e612b336963b83fc9a1/title.png)
+
 Do you want to know more about it?
 
 - Flowdiagram
