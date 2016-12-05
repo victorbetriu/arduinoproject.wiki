@@ -10,6 +10,8 @@ That is the reason why we want people to reflect about it through an interactive
 That is the reason why we want to present you...
 ![](https://github.com/victorbetriu/arduinoproject/blob/1183f495dc023479d2bf3e612b336963b83fc9a1/title.png)
 
+![](https://github.com/victorbetriu/arduinoproject/blob/93e2acfff75b79c9959bd9fc8cadd17bce4b5be5/poem.jpg)
+
 Do you want to know more about it?
 
 - [Interaction] (https://github.com/victorbetriu/arduinoproject/wiki/Interaction)
@@ -17,8 +19,3 @@ Do you want to know more about it?
 - [Material list] (https://github.com/victorbetriu/arduinoproject/wiki/Material-list)
 - [Components connections] (https://github.com/victorbetriu/arduinoproject/wiki/Connections)
 - [Pseudo Code] (https://github.com/victorbetriu/arduinoproject/wiki/Code)
-
-You can see what will do our project through a basic and simple [flowdiagram](https://github.com/victorbetriu/arduinoproject/blob/master/ARDUINO_Diagramflow.jpg)
-
-There is also a [storytelling](https://github.com/victorbetriu/arduinoproject/blob/master/ARDUINO_Storytelling.jpg) so that you can see how the product and the viewers
-interact 
