@@ -23,3 +23,4 @@ Do you want to know more about it?
 - [Material list] (https://github.com/victorbetriu/arduinoproject/wiki/5.-Material-list)
 - [Components connections] (https://github.com/victorbetriu/arduinoproject/wiki/6.-Components-Connections)
 - [Pseudo Code] (https://github.com/victorbetriu/arduinoproject/wiki/7.-Pseudo-Code)
+- [Final Code] (https://github.com/victorbetriu/arduinoproject/wiki/8.-Final-Code-Commented)
