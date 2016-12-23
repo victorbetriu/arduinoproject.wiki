@@ -13,7 +13,7 @@ That is the reason why we want to present you...
 ![](https://github.com/victorbetriu/arduinoproject/blob/93e2acfff75b79c9959bd9fc8cadd17bce4b5be5/poem.jpg)
 
 
-_Inspired on Florence poem_
+_Inspired on St.Jude, a poem of Florence Welch_
 
 Do you want to know more about it?
 
