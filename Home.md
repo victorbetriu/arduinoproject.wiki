@@ -19,9 +19,10 @@ Do you want to know more about it?
 
 - [Idea Proposal] (https://github.com/victorbetriu/arduinoproject/wiki/2.-Idea-Proposal)
 - [Interaction] (https://github.com/victorbetriu/arduinoproject/wiki/3.-Interaction)
-- [Requirements & Components] (https://github.com/victorbetriu/arduinoproject/wiki/4.-Requirements-&-Components)
+- [Requirements and Components] (https://github.com/victorbetriu/arduinoproject/wiki/4.-Requirements-&-Components)
 - [Material list] (https://github.com/victorbetriu/arduinoproject/wiki/5.-Material-list)
 - [Components connections] (https://github.com/victorbetriu/arduinoproject/wiki/6.-Components-Connections)
 - [Pseudo Code] (https://github.com/victorbetriu/arduinoproject/wiki/7.-Pseudo-Code)
 - [Final Code Commented] (https://github.com/victorbetriu/arduinoproject/wiki/8.-Final-Code-Commented)
 - [Video and Prototyping] (https://github.com/victorbetriu/arduinoproject/wiki/9.-Video-and-Prototype)
+- [Future Work] (https://github.com/victorbetriu/arduinoproject/wiki/Z.-Future-Work)
