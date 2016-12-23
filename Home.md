@@ -1,6 +1,6 @@
 Welcome! We are Helena, Victor and Anna. We will use this wiki to show you the project we're working on programming with Arduino.
 
-##PROJECT DESCRIPTION
+##PROJECT DESCRIPTION. _Jokull_
 
 The principal idea we want to transmit is a metaphor about climate change.
 Nowadays, it's a current issue we hear currently at the news. We all know it has harmful effects for our planets, but we keep going without caring too much to react and change our habits.
@@ -13,7 +13,7 @@ That is the reason why we want to present you...
 ![](https://github.com/victorbetriu/arduinoproject/blob/93e2acfff75b79c9959bd9fc8cadd17bce4b5be5/poem.jpg)
 
 
-
+_Inspired on Florence poem_
 
 Do you want to know more about it?
 
